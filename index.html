@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>Are u human?</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="follower" id="follower" aria-hidden="true"></div>
+
+        <div class="stage" id="stage" tabindex="0">
+            <div class="card" id="card">
+                <h2>Human like?</h2>
+
+                <div class="row">
+                    <div class="pill" id="pointerType">pointer: -</div>
+                    <div class="pill" id="isTrusted">trusted: -</div>
+                    <div class="pill" id="visibility">visibility: -</div>
+                    <div class="big-score" id="score">—</div>
+                </div>
+
+                <div class="coords" id="coords">client: -, page: -, screen: -</div>
+
+                <div style="display: flex; gap: 8px">
+                    <div style="flex: 1">
+                        <div style="font-size: 13px; color: var(--muted); margin-bottom: 6px">Movement metrics</div>
+                        <div class="log" id="metrics"></div>
+                    </div>
+                </div>
+
+                <div class="footer">
+                    <div style="margin-top: 8px">Heuristics: direction of change • interval event • speed variants • event.isTrusted</div>
+                    <div style="margin-top: 6px; color: var(--muted)"><small>Created by UBAYDILAH</small></div>
+                </div>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
